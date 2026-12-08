@@ -1,11 +1,8 @@
 [project]
 name = "online-retail-analysis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Exploratory analysis and preprocessing of Online Retail sales time series"
 readme = "README.md"
-authors = [
-    { name = "Ваше Имя", email = "ruslan.arkwen@gmail.com" }
-]
 requires-python = ">=3.12"
 dependencies = []
 
